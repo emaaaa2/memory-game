@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "outDir": "dist",
+    "module": "es6",
+    "target": "es6",
+    "sourceMap": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "lib": ["ES6", "DOM"]
+  },
+  "include": [
+    "*.ts",
+    "models/*.ts"
+  ]
+}
